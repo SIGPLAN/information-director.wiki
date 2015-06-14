@@ -23,5 +23,11 @@ You need to access cpanel `sigplan.hosting.acm.org/cpanel`
 
  * Make sure when you use SSH into A2 you change the port to 7822....its not the standard ssh on port 22
 
- * `sigplan`, & **password**
+ * Use `sigplan` & **password**
+
+For there you can access:
+
+ * subdomains
+
+
 
