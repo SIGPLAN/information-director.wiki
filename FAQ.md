@@ -29,5 +29,7 @@ For there you can access:
 
  * subdomains
 
+## How do I set up a redirections?
 
+Log into sigplan.hosting.acm.org/cpanel, and add a subdomain, then add a redirect
 
