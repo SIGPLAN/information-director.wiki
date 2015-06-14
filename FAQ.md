@@ -17,3 +17,12 @@ Adding people to lists is the second box here.
 Changing the owners of the list:
 List Management ->  List configuration.  I usually do it manually; our tech staff recommend doing it with the wizard, because there’s less likelihood of error.   (I do it manually because I’m usually making one, at most two, changes to a single list.)
  
+## How do I edit the website virtual machine?
+
+You need to access cpanel `sigplan.hosting.acm.org/cpanel`
+
+ * Make sure when you use SSH into A2 you change the port to 7822....its not the standard ssh on port 22
+
+
+
+
