@@ -31,5 +31,11 @@ For there you can access:
 
 ## How do I set up a redirections?
 
-Log into sigplan.hosting.acm.org/cpanel, and add a subdomain, then add a redirect
+There are subdomains *and* Addon Domains. 
+
+ * Log into sigplan.hosting.acm.org/cpanel,
+ * Add an addon.
+
+
+
 
