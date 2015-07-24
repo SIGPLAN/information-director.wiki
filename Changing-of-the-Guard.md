@@ -41,6 +41,9 @@ Subscriptions
  - [ ] Add new ID as maintainer of SIGPLAN email lists. (SIGPLAN PoC)
  - [ ] Add new ID's email to <infodir_sigplan@acm.org>  (SIGPLAN PoC)
 
+Social Media
+  - Facebook, Google+, Twitter
+
 Mailing List
  - Explain how the the email list is constructed.
  - Add new ID's permissions for the web form.
