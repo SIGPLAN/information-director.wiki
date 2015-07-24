@@ -1,5 +1,24 @@
 ## How to become Information Director
 
+## History
+
+
+
+ Who | What | When
+-----|------|------
+Jack Davidson <jwd@VIRGINIA.EDU> | SIGPLAN ID | ?-2011
+Mark Bailey <mbailey@hamilton.edu> | Editor, SIGPLAN Notices | ?-2011
+
+In 2011, the roles of Information Director and Editor, SIGPLAN Notices were 
+informally merged.
+
+ Who | When
+-----|------
+Andy Gill <andygill@ku.edu> | 2011-2015 
+Matthew Fluet <mtf@cs.rit.edu> | 2015-
+
+
+
 ### Duties
 
 Information Director:
