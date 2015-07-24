@@ -1,0 +1,34 @@
+## How to become Information Director
+
+### Duties
+
+Information Director:
+ - Monthly email. I have a script to help with this, but takes a couple of hours to get ready. I want to replace this will RSS at some point.
+ - Website. 1~3 change requests per week. Some trivial, some involved. The redesign on github pages helped here. Once upon a time, I was editing raw HTML.
+ - LaTeX style file. This is an ongoing battle. See https://github.com/SIGPLAN/online/issues, for example.
+ - There is a blog that is coming online, that will need curated.
+ 
+SIGPLAN Notices Editor:
+ - Approve the cover pages for SIGPLAN Notices issues. 10% ~ 20% have mistakes that need fixed (like “the the”)
+ - Compile and edit the special issue. This involves gathering ~8 reports, making them consistent (some are in ASCII, for example), and light copy editing, letting the EC see the final draft before printing, etc.
+ - Sometimes chase up the DL for SIGPLAN Notices issues.
+ - Write letters stating that a specific article appears in a specific volume.
+
+### Transferring Ownership
+
+Subscriptions
+ - [x] Add new ID to github group as owner. (Old ID)
+ - [ ] Add new ID to SIGPLAN EC piazza. (New ID)
+ - [ ] Add new ID as maintainer of SIGPLAN email lists. (SIGPLAN PoC)
+ - [ ] Add new ID's email to <infodir_sigplan@acm.org>  (SIGPLAN PoC)
+
+Mailing List
+ - Explain how the the email list is constructed.
+ - Add new ID's permissions for the web form.
+
+
+
+
+
+
+
