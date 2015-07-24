@@ -42,7 +42,9 @@ Subscriptions
  - [ ] Add new ID's email to <infodir_sigplan@acm.org>  (SIGPLAN PoC)
 
 Social Media
-  - Facebook, Google+, Twitter
+  - [ ] Facebook
+  - [ ] Google+ (might not matter)
+  - [ ] Twitter
 
 Mailing List
  - Explain how the the email list is constructed.
