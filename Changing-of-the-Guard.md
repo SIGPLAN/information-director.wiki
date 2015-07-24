@@ -44,6 +44,7 @@ Subscriptions
 Mailing List
  - Explain how the the email list is constructed.
  - Add new ID's permissions for the web form.
+ - Explain how to email to the group.
 
 
 
