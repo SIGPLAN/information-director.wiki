@@ -47,9 +47,14 @@ Social Media
   - [ ] Twitter
 
 Mailing List
- - Explain how the the email list is constructed.
- - Add new ID's permissions for the web form.
- - Explain how to email to the group.
+ - [x] Explain how the the email list is constructed.
+ - [x] Add new ID's permissions for the web form.
+ - [x] Explain how to email to the group.
+
+The CFPs come in three forms, emails to the ID directly, or infodir_sigplan@acm.org, or via the online form, which the new ID can change/redo/shutdown as they see fit. Its all **very* ad-hoc.
+
+AG: I run a script on the .csv from the online form, to draft the first email, manually cut and paste the additional emails, review, and email it to everyone. The email is SIGPLAN-ANNOUNCE@LISTSERV.ACM.ORG, which is a closed email.
+
 
 
 
