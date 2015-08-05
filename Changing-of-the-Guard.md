@@ -37,14 +37,17 @@ SIGPLAN Notices Editor:
 
 Subscriptions
  - [x] Add new ID to github group as owner. (Old ID)
- - [ ] Add new ID to SIGPLAN EC piazza. (New ID)
+ - [ ] Add new ID to SIGPLAN EC piazza. (SIGPLAN EC Chair)
  - [ ] Add new ID as maintainer of SIGPLAN email lists. (SIGPLAN PoC)
- - [ ] Add new ID's email to <infodir_sigplan@acm.org>  (SIGPLAN PoC)
+ - [x] Add new ID's email to <infodir_sigplan@acm.org>  (SIGPLAN PoC)
 
 Social Media
   - [ ] Facebook
   - [ ] Google+ (might not matter)
   - [ ] Twitter
+
+Website
+ - [x] Explain how the website is built/pushed.
 
 Mailing List
  - [x] Explain how the the email list is constructed.
@@ -54,11 +57,3 @@ Mailing List
 The CFPs come in three forms, emails to the ID directly, or infodir_sigplan@acm.org, or via the online form, which the new ID can change/redo/shutdown as they see fit. Its all **very* ad-hoc.
 
 AG: I run a script on the .csv from the online form, to draft the first email, manually cut and paste the additional emails, review, and email it to everyone. The email is SIGPLAN-ANNOUNCE@LISTSERV.ACM.ORG, which is a closed email.
-
-
-
-
-
-
-
-
